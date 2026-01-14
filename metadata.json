@@ -1,0 +1,5 @@
+{
+  "name": "Retro Terminal C++ Simulator",
+  "description": "A high-fidelity retro terminal emulator that simulates a C++ Tic-Tac-Toe game with ASCII graphics, typewriter animations, and live code generation.",
+  "requestFramePermissions": []
+}
